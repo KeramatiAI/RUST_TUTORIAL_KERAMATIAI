@@ -1,4 +1,4 @@
-Rust - Constants
+// Rust - Constants
 // Constants represent values that cannot be changed. If you declare a constant then there is no way its value changes. The keyword for using constants is const. Constants must be explicitly typed. Following is the syntax to declare a constant.
 //
 // const VARIABLE_NAME:dataType = value;
