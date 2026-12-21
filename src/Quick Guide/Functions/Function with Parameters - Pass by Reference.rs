@@ -1,18 +1,19 @@
-// Pass by Value
-// When a method is invoked, a new storage location is created for each value parameter. The values of the actual parameters are copied into them. Hence, the changes made to the parameter inside the invoked method have no effect on the argument.
+// Pass by Reference
+// When you pass parameters by reference, unlike value parameters, a new storage location is not created for these parameters. The reference parameters represent the same memory location as the actual parameters that are supplied to the method. Parameter values can be passed by reference by prefixing the variable name with an & .
 //
-// The following example declares a variable no, which is initially 5. The variable is passed as parameter (by value) to the mutate_no_to_zero()functionnction, which changes the value to zero. After the function call when control returns back to main method the value will be the same.
+// In the example given below, we have a variable no, which is initially 5. A reference to the variable no is passed to the mutate_no_to_zero() function. The function operates on the original variable. After the function call, when control returns back to main method, the value of the original variable will be the zero.
 
-fn main(){
-    let no:i32 = 5;
-    mutate_no_to_zero(no);
+fn main() {
+    let mut no:i32 = 5;
+    mutate_no_to_zero(&mut no);
     println!("The value of no is:{}",no);
 }
-
-fn mutate_no_to_zero(mut param_no: i32) {
-    param_no = param_no*0;
-    println!("param_no value is :{}",param_no);
+fn mutate_no_to_zero(param_no:&mut i32){
+    *param_no = 0; //de reference
 }
 // Output
-// param_no value is :0
-// The value of no is:5
+// The * operator is used to access value stored in the memory location that the variable param_no points to. This is also known as dereferencing.
+//
+// The output will be −
+//
+// The value of no is 0.
