@@ -9,5 +9,6 @@ fn main(){
 fn display(param_name:String){
     println!("param_name value is :{}",param_name);
 }
+
 // Output
 // param_name value is :TutorialsPoint
