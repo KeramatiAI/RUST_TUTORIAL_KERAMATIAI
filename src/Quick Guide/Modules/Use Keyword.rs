@@ -3,7 +3,7 @@
 //
 // Syntax
 use public_module_name::function_name;
-Illustration
+// Illustration
 pub mod movies {
     pub fn play(name:String) {
         println!("Playing movie {}",name);
