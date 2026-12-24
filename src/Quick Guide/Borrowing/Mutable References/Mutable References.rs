@@ -1,0 +1,2 @@
+// Mutable References
+// A function can modify a borrowed resource by using a mutable reference to such resource. A mutable reference is prefixed with &mut. Mutable references can operate only on mutable variables.
