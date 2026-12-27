@@ -11,4 +11,3 @@ fn main() {
 }
 // Output
 // size of the set is 3
-// Illustration - iter()
