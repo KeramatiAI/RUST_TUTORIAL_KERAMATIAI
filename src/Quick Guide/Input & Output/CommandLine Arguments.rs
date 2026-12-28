@@ -11,7 +11,7 @@ fn main(){
     //print total number of values passed
     for arg in cmd_line {
         println!("[{}]",arg); //print all values passed
-        as commandline arguments
+        // as commandline arguments
     }
 }
 // The program will generate a file main.exe once compiled. Multiple command line parameters should be separated by space. Execute main.exe from the terminal as main.exe hello tutorialspoint.
