@@ -1,5 +1,5 @@
-Copy a file
-The following example copies the contents in a file to a new file.
+// Copy a file
+// The following example copies the contents in a file to a new file.
 
 use std::io::Read;
 use std::io::Write;
